@@ -1,0 +1,16 @@
+{
+  "name": "mwd-angebote",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "image-size": "^2.3.0"
+  }
+}
